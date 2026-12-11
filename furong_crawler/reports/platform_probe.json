@@ -1,0 +1,113 @@
+{
+  "checked_at": "2026-12-11T22:02:37.375642+08:00",
+  "results": [
+    {
+      "name": "去哪儿-景点点评接口",
+      "url": "https://touch.piao.qunar.com/touch/getCommentsAndTravelTips.htm?sightId=3821446453&pageSize=10&pageNum=1&fromType=SIGHT",
+      "status": 200,
+      "size": 25259,
+      "ok": true,
+      "reason": "公开可访问",
+      "seconds": 0.9461296999943443
+    },
+    {
+      "name": "去哪儿-景点页",
+      "url": "https://sight.qunar.com/12128/comment",
+      "status": 200,
+      "size": 84878,
+      "ok": true,
+      "reason": "公开可访问",
+      "seconds": 2.2452565999992657
+    },
+    {
+      "name": "同程-景点点评接口",
+      "url": "https://m.ly.com/wlfrontend/wxapi/SceneryCommentList.html?sceneryId=229&userId=0&type=0&flag=1&page=1&pageSize=20",
+      "status": 200,
+      "size": 22328,
+      "ok": true,
+      "reason": "公开可访问",
+      "seconds": 0.4315063999965787
+    },
+    {
+      "name": "携程-移动点评页",
+      "url": "https://m.ctrip.com/webapp/you/commentWeb/commentList?businessId=17371&businessType=11&poiId=10558754&openapp=5",
+      "status": 200,
+      "size": 111969,
+      "ok": true,
+      "reason": "公开可访问",
+      "seconds": 0.48581519999424927
+    },
+    {
+      "name": "携程-酒店详情",
+      "url": "https://mm.ctrip.com/html5/hotel/hoteldetail/2018214.html",
+      "status": 200,
+      "size": 120844,
+      "ok": true,
+      "reason": "公开可访问",
+      "seconds": 0.48290189998806454
+    },
+    {
+      "name": "百度检索",
+      "url": "https://www.baidu.com/s?wd=%E8%8A%99%E8%93%89%E9%95%87",
+      "status": 200,
+      "size": 2351035,
+      "ok": true,
+      "reason": "公开可访问",
+      "seconds": 1.9854290000221226
+    },
+    {
+      "name": "百家号攻略",
+      "url": "https://baijiahao.baidu.com/s?id=1804363098385731694",
+      "status": 200,
+      "size": 311134,
+      "ok": true,
+      "reason": "公开可访问",
+      "seconds": 3.548890100006247
+    },
+    {
+      "name": "马蜂窝",
+      "url": "https://www.mafengwo.cn/poi/5423.html",
+      "status": 202,
+      "size": 209,
+      "ok": false,
+      "reason": "HTTP 202，209 字节",
+      "seconds": 0.20985519999521784
+    },
+    {
+      "name": "携程PC",
+      "url": "https://you.ctrip.com/sight/yongshun1446211/17371.html",
+      "status": 200,
+      "size": 7435,
+      "ok": false,
+      "reason": "跳转验证页，未绕过",
+      "seconds": 0.34246379998512566
+    },
+    {
+      "name": "Trip.com",
+      "url": "https://www.trip.com/travel-guide/attraction/yongshun-120579/",
+      "status": 432,
+      "size": 57,
+      "ok": false,
+      "reason": "HTTP 432，57 字节",
+      "seconds": 0.3948863999976311
+    },
+    {
+      "name": "Tripadvisor",
+      "url": "https://www.tripadvisor.com/",
+      "status": 403,
+      "size": 775,
+      "ok": false,
+      "reason": "HTTP 403，775 字节",
+      "seconds": 0.5909171999956015
+    },
+    {
+      "name": "Klook",
+      "url": "https://www.klook.com/zh-CN/",
+      "status": 403,
+      "size": 938,
+      "ok": false,
+      "reason": "HTTP 403，938 字节",
+      "seconds": 0.33297630000743084
+    }
+  ]
+}

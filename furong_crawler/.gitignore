@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Browser automation artifacts (local only)
+.selenium/
+.chrome_profile*/
+.chrome_profile2/
+
+# Large raw page snapshots (kept locally; DB contains raw_items)
+data/raw/
+data/exports/raw_items.jsonl
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

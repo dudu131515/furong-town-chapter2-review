@@ -1,0 +1,128 @@
+project:
+  name: 芙蓉镇多平台旅游数据采集
+  version: 1.0.0
+  timezone: Asia/Shanghai
+
+paths:
+  data: data
+  raw: data/raw
+  db: data/furong.db
+  exports: data/exports
+  logs: logs
+  reports: reports
+
+crawl:
+  delay: 2.0
+  timeout: 25
+  retries: 3
+  backoff: 2.0
+  max_pages: 0
+  date_from: "2024-01-01"
+  domain_delay:
+    sight.qunar.com: 2.0
+    touch.piao.qunar.com: 2.0
+    piao.qunar.com: 2.0
+    m.ly.com: 2.0
+    www.ly.com: 2.0
+    m.ctrip.com: 2.5
+    mm.ctrip.com: 2.5
+    wap.ctrip.com: 2.5
+    baijiahao.baidu.com: 1.5
+    jingyan.baidu.com: 1.5
+    www.baidu.com: 1.5
+    www.sohu.com: 1.5
+    www.163.com: 1.5
+  user_agents:
+    mobile: "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1"
+    desktop: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+
+targets:
+  qunar:
+    sight_id: 3821446453
+    poi_id: 12128
+    comment_api: "https://touch.piao.qunar.com/touch/getCommentsAndTravelTips.htm"
+    page_size: 10
+  tongcheng:
+    scenery_id: 229
+    comment_api: "https://m.ly.com/wlfrontend/wxapi/SceneryCommentList.html"
+    page_size: 20
+  ctrip:
+    business_id: 17371
+    business_type: 11
+    poi_id: 10558754
+    comment_page: "https://m.ctrip.com/webapp/you/commentWeb/commentList"
+    comment_api: "https://m.ctrip.com/restapi/soa2/13444/json/getCommentCollapseList"
+    page_size: 50
+  ctrip_hotels:
+    - 2018214
+    - 107196361
+    - 106841676
+
+keywords:
+  - 芙蓉镇
+  - 永顺芙蓉镇
+  - 王村
+  - 芙蓉镇夜景
+  - 芙蓉镇演出
+  - 花开芙蓉
+  - 毕兹卡的狂欢
+  - 摸泥节
+  - 芙蓉镇民宿
+  - 芙蓉镇旅游攻略
+  - 凤凰芙蓉镇联游
+  - Furong Ancient Town
+
+article_queries:
+  - 芙蓉镇 旅游攻略
+  - 芙蓉镇 游记
+  - 芙蓉镇 夜景 攻略
+  - 芙蓉镇 演出 毕兹卡的狂欢
+  - 芙蓉镇 民宿 推荐
+  - 芙蓉镇 摸泥节
+  - 凤凰 芙蓉镇 联游
+  - 芙蓉镇 一日游
+
+article_domains:
+  - baijiahao.baidu.com
+  - jingyan.baidu.com
+  - www.sohu.com
+  - www.163.com
+  - news.163.com
+  - www.sina.com.cn
+  - k.sina.com.cn
+  - new.qq.com
+  - www.ifeng.com
+  - www.thepaper.cn
+  - travel.sina.com.cn
+
+# 已通过公开检索确认的游记/攻略页面，作为检索结果的补充种子
+article_seed_urls:
+  - https://baijiahao.baidu.com/s?id=1880661983070133124
+  - https://baijiahao.baidu.com/s?id=1878722679892297613
+  - https://baijiahao.baidu.com/s?id=1801547188442301601
+  - https://baijiahao.baidu.com/s?id=1836957164041405333
+  - https://baijiahao.baidu.com/s?id=1783632559010912705
+  - https://baijiahao.baidu.com/s?id=1878886325590015570
+
+blocked_probes:
+  - name: 马蜂窝
+    url: "https://www.mafengwo.cn/poi/5423.html"
+    expect: "412/202 反爬挑战"
+  - name: 携程PC
+    url: "https://you.ctrip.com/sight/yongshun1446211/17371.html"
+    expect: "验证页拦截"
+  - name: Trip.com
+    url: "https://www.trip.com/travel-guide/attraction/yongshun-120579/"
+    expect: "验证/432 拦截"
+  - name: Tripadvisor
+    url: "https://www.tripadvisor.com/"
+    expect: "403 拦截"
+  - name: Klook
+    url: "https://www.klook.com/zh-CN/"
+    expect: "403 拦截"
+
+quality:
+  min_body_len: 50
+  full_body_len: 100
+  near_dup_hamming: 3
+  sample_verify: 20

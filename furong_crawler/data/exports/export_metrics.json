@@ -1,0 +1,11 @@
+{
+  "records": 3981,
+  "unique": 3841,
+  "valid": 3696,
+  "valid_2024_2026": 2491,
+  "valid_filtered": 2491,
+  "date_from": "2024-01-01",
+  "date_to": "2026-12-31",
+  "duplicates": 140,
+  "exported_at": "2026-12-11T22:55:13+08:00"
+}

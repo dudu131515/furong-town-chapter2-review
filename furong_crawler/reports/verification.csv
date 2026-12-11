@@ -1,0 +1,39 @@
+﻿record_id,platform,ok,detail,source_url
+QN-F1969FA6A3,去哪儿,True,HTTP 200，正文匹配,https://touch.piao.qunar.com/touch/getCommentsAndTravelTips.htm?sightId=3821446453&pageSize=10&pageNum=78&fromType=SIGHT
+QN-99278B9543,去哪儿,True,HTTP 200，正文匹配,https://touch.piao.qunar.com/touch/getCommentsAndTravelTips.htm?sightId=3821446453&pageSize=10&pageNum=12&fromType=SIGHT
+QN-08CD5E8547,去哪儿,True,HTTP 200，正文匹配,https://touch.piao.qunar.com/touch/getCommentsAndTravelTips.htm?sightId=3821446453&pageSize=10&pageNum=3&fromType=SIGHT
+QN-8440E01E45,去哪儿,True,HTTP 200，正文匹配,https://touch.piao.qunar.com/touch/getCommentsAndTravelTips.htm?sightId=3821446453&pageSize=10&pageNum=30&fromType=SIGHT
+QN-D627F2BB4F,去哪儿,True,HTTP 200，正文匹配,https://touch.piao.qunar.com/touch/getCommentsAndTravelTips.htm?sightId=3821446453&pageSize=10&pageNum=28&fromType=SIGHT
+QN-D67EF9AB5F,去哪儿,True,HTTP 200，正文匹配,https://touch.piao.qunar.com/touch/getCommentsAndTravelTips.htm?sightId=3821446453&pageSize=10&pageNum=27&fromType=SIGHT
+QN-BE61C4F563,去哪儿,True,HTTP 200，正文匹配,https://touch.piao.qunar.com/touch/getCommentsAndTravelTips.htm?sightId=3821446453&pageSize=10&pageNum=15&fromType=SIGHT
+QN-8625177657,去哪儿,True,HTTP 200，正文匹配,https://touch.piao.qunar.com/touch/getCommentsAndTravelTips.htm?sightId=3821446453&pageSize=10&pageNum=11&fromType=SIGHT
+TC-E3DC0212E2,同程,True,HTTP 200，正文匹配,https://m.ly.com/wlfrontend/wxapi/SceneryCommentList.html?sceneryId=229&userId=0&type=0&flag=1&page=5&pageSize=20
+TC-D4E674C2F1,同程,True,HTTP 200，正文匹配,https://m.ly.com/wlfrontend/wxapi/SceneryCommentList.html?sceneryId=229&userId=0&type=0&flag=1&page=1&pageSize=20
+TC-CB55C27A3A,同程,True,HTTP 200，正文匹配,https://m.ly.com/wlfrontend/wxapi/SceneryCommentList.html?sceneryId=229&userId=0&type=0&flag=1&page=4&pageSize=20
+TC-217593CA1D,同程,True,HTTP 200，正文匹配,https://m.ly.com/wlfrontend/wxapi/SceneryCommentList.html?sceneryId=229&userId=0&type=0&flag=1&page=1&pageSize=20
+TC-C842C5F5E9,同程,True,HTTP 200，正文匹配,https://m.ly.com/wlfrontend/wxapi/SceneryCommentList.html?sceneryId=229&userId=0&type=0&flag=1&page=1&pageSize=20
+TC-CB8956FC28,同程,True,HTTP 200，正文匹配,https://m.ly.com/wlfrontend/wxapi/SceneryCommentList.html?sceneryId=229&userId=0&type=0&flag=1&page=5&pageSize=20
+TC-08D611D9B9,同程,True,HTTP 200，正文匹配,https://m.ly.com/wlfrontend/wxapi/SceneryCommentList.html?sceneryId=229&userId=0&type=0&flag=1&page=1&pageSize=20
+TC-B7B860B86B,同程,True,HTTP 200，正文匹配,https://m.ly.com/wlfrontend/wxapi/SceneryCommentList.html?sceneryId=229&userId=0&type=0&flag=1&page=5&pageSize=20
+CT-342968CBF5,携程,True,第51页 commentId 命中，正文一致,https://m.ctrip.com/restapi/soa2/13444/json/getCommentCollapseList
+CT-05BD4E0280,携程,True,第2页 commentId 命中，正文一致,https://m.ctrip.com/restapi/soa2/13444/json/getCommentCollapseList
+CT-1BE1405E64,携程,True,第60页 commentId 命中，正文一致,https://m.ctrip.com/restapi/soa2/13444/json/getCommentCollapseList
+CT-5472139B41,携程,True,第11页 commentId 命中，正文一致,https://m.ctrip.com/restapi/soa2/13444/json/getCommentCollapseList
+CT-F4BEFEF4E1,携程,True,第57页 commentId 命中，正文一致,https://m.ctrip.com/restapi/soa2/13444/json/getCommentCollapseList
+CT-087D3AA702,携程,True,第35页 commentId 命中，正文一致,https://m.ctrip.com/restapi/soa2/13444/json/getCommentCollapseList
+CT-75917A2AB3,携程,True,第13页 commentId 命中，正文一致,https://m.ctrip.com/restapi/soa2/13444/json/getCommentCollapseList
+CT-1AD54D4405,携程,True,第41页 commentId 命中，正文一致,https://m.ctrip.com/restapi/soa2/13444/json/getCommentCollapseList
+CTH-27CE80B6FC,携程酒店,True,HTTP 200，正文匹配,https://mm.ctrip.com/html5/hotel/hoteldetail/76449695.html
+CTH-4CA63FB886,携程酒店,True,HTTP 200，正文匹配,https://mm.ctrip.com/html5/hotel/hoteldetail/106841676.html
+CTH-59168706FE,携程酒店,True,HTTP 200，正文匹配,https://mm.ctrip.com/html5/hotel/hoteldetail/2018214.html
+CTH-23FB0ED881,携程酒店,True,HTTP 200，正文匹配,https://mm.ctrip.com/html5/hotel/hoteldetail/112740386.html
+CTH-DB5AFCE40B,携程酒店,True,HTTP 200，正文匹配,https://mm.ctrip.com/html5/hotel/hoteldetail/107196361.html
+CTH-CE6C78C3E2,携程酒店,True,HTTP 200，正文匹配,https://mm.ctrip.com/html5/hotel/hoteldetail/2916247.html
+ART-A6E88A1E0B,游记攻略,True,HTTP 200，正文匹配,https://www.163.com/dy/article/IQ1N0MSQ0514R9KQ.html
+ART-B0F3B69905,游记攻略,True,HTTP 200，正文匹配,https://baijiahao.baidu.com/s?id=1801547188442301601
+ART-BF17F80488,游记攻略,True,HTTP 200，正文匹配,https://baijiahao.baidu.com/s?id=1783632559010912705
+ART-930E1EF36D,游记攻略,True,HTTP 200，正文匹配,https://news.qq.com/rain/a/20220422A0DO0500
+ART-DFD87CE930,游记攻略,True,HTTP 200，正文匹配,https://baijiahao.baidu.com/s?id=1878722679892297613
+ART-E7046CA1F0,游记攻略,True,HTTP 200，正文匹配,https://baijiahao.baidu.com/s?id=1880661983070133124
+ART-7425F82D6E,游记攻略,True,HTTP 200，正文匹配,https://baijiahao.baidu.com/s?id=1880980860317065288&wfr=spider&for=pc
+ART-7969653309,游记攻略,True,HTTP 200，正文匹配,https://www.sohu.com/a/669344141_120820773

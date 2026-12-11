@@ -1,0 +1,21 @@
+{
+  "finished_at": "2026-12-11T22:49:50+08:00",
+  "adapters": [
+    {
+      "platform": "携程",
+      "task": "sight:17371",
+      "requests": 60,
+      "failures": 0,
+      "items": 2879,
+      "new_items": 2879,
+      "duplicates": 0,
+      "status": "ok",
+      "note": ""
+    }
+  ],
+  "dedupe": {
+    "exact": 139,
+    "near": 1,
+    "total": 3981
+  }
+}
